@@ -12,31 +12,25 @@
 :root{--bg:#0a0f1e;--bg2:#111827;--bg3:#1e293b;--bg4:#334155;--acc:#3b82f6;--ac2:#60a5fa;--ac3:#2563eb;--grn:#22c55e;--org:#f97316;--red:#ef4444;--pur:#a855f7;--yel:#eab308;--cyn:#06b6d4;--t1:#f1f5f9;--t2:#94a3b8;--t3:#64748b;--brd:#1e293b}
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--t1);min-height:100vh;padding-bottom:80px;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
 ::-webkit-scrollbar{width:0}
-
 .hdr{background:linear-gradient(135deg,var(--bg2),var(--bg));padding:16px;position:sticky;top:0;z-index:100;border-bottom:1px solid var(--brd);display:flex;justify-content:space-between;align-items:center}
 .hdr h1{font-size:20px;font-weight:800;background:linear-gradient(135deg,var(--ac2),var(--pur));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .hdr-d{font-size:11px;color:var(--t3)}
-
 .bnav{position:fixed;bottom:0;left:0;right:0;background:var(--bg2);border-top:1px solid var(--brd);display:flex;justify-content:space-around;padding:4px 0 max(4px,env(safe-area-inset-bottom));z-index:1000}
 .ni{display:flex;flex-direction:column;align-items:center;gap:1px;padding:4px 6px;border-radius:8px;cursor:pointer;color:var(--t3);font-size:8px;font-weight:600;border:none;background:none}
 .ni.on{color:var(--ac2);background:rgba(59,130,246,.1)}
 .ni svg{width:20px;height:20px}
-
 .pg{display:none;padding:12px;animation:fi .25s}
 .pg.on{display:block}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
-
 .cd{background:var(--bg2);border-radius:14px;padding:14px;margin-bottom:10px;border:1px solid var(--brd)}
 .cd-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .cd-t{font-size:14px;font-weight:700}
 .badge{font-size:10px;padding:3px 9px;border-radius:16px;font-weight:600}
-
 .sg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
 .sc{background:var(--bg2);border-radius:12px;padding:12px;border:1px solid var(--brd);position:relative;overflow:hidden}
 .sc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px}
 .sc.bl::before{background:var(--acc)}.sc.gr::before{background:var(--grn)}.sc.or::before{background:var(--org)}.sc.pu::before{background:var(--pur)}
 .sc .ico{font-size:16px;margin-bottom:4px}.sc .val{font-size:20px;font-weight:800}.sc .lbl{font-size:10px;color:var(--t3);margin-top:1px}
-
 .btn{padding:10px 16px;border-radius:10px;border:none;font-size:13px;font-weight:700;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:6px;justify-content:center}
 .btn:active{transform:scale(.97)}
 .bp{background:linear-gradient(135deg,var(--acc),var(--ac3));color:#fff;width:100%}
@@ -44,7 +38,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .bo{background:transparent;border:1px solid var(--brd);color:var(--t1)}
 .bd{background:var(--red);color:#fff;padding:6px 10px;font-size:11px}
 .bsm{padding:7px 11px;font-size:11px;border-radius:7px}
-
 .fg{margin-bottom:11px}
 .fl{display:block;font-size:11px;font-weight:600;color:var(--t2);margin-bottom:4px}
 .fi{width:100%;padding:10px 11px;border-radius:8px;border:1px solid var(--brd);background:var(--bg);color:var(--t1);font-size:14px;-webkit-appearance:none}
@@ -53,56 +46,46 @@ select.fi{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.o
 textarea.fi{resize:vertical;font-family:inherit}
 .fr{display:grid;grid-template-columns:1fr 1fr;gap:7px}
 .fr3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
-
 .mo{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.7);z-index:2000;align-items:flex-end;justify-content:center}
 .mo.on{display:flex}
 .mc{background:var(--bg2);border-radius:16px 16px 0 0;padding:18px 14px max(18px,env(safe-area-inset-bottom));width:100%;max-width:500px;max-height:85vh;overflow-y:auto;animation:su .25s}
 @keyframes su{from{transform:translateY(100%)}to{transform:translateY(0)}}
 .mh{width:30px;height:3px;background:var(--t3);border-radius:2px;margin:0 auto 12px}
 .mt{font-size:17px;font-weight:800;margin-bottom:12px}
-
 .st{font-size:16px;font-weight:800;margin:14px 0 10px}
 .tabs{display:flex;gap:5px;margin-bottom:12px;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .tab{padding:6px 12px;border-radius:16px;font-size:11px;font-weight:600;cursor:pointer;white-space:nowrap;border:1px solid var(--brd);background:transparent;color:var(--t2)}
 .tab.on{background:var(--acc);color:#fff;border-color:var(--acc)}
-
 .li{background:var(--bg);border-radius:10px;padding:12px;margin-bottom:7px;border:1px solid var(--brd)}
 .li-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
 .li-t{font-weight:700;font-size:14px}
 .li-d{font-size:11px;color:var(--t3)}
 .li-s{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .stag{background:rgba(59,130,246,.12);color:var(--ac2);padding:3px 8px;border-radius:5px;font-size:11px;font-weight:600}
-
 .mb{margin-top:6px}
 .mb-l{display:flex;justify-content:space-between;font-size:11px;margin-bottom:3px}
 .mb-t{height:6px;background:var(--bg);border-radius:3px;overflow:hidden}
 .mb-f{height:100%;border-radius:3px;transition:width .4s}
 .mb-f.pro{background:var(--acc)}.mb-f.car{background:var(--org)}.mb-f.fat{background:var(--pur)}.mb-f.cal{background:var(--grn)}
-
 .mi{background:var(--bg);border-radius:9px;padding:10px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;border:1px solid var(--brd)}
 .mi h4{font-size:13px;font-weight:600}.mi p{font-size:11px;color:var(--t3);margin-top:1px}
 .mm{display:flex;gap:5px;font-size:10px;font-weight:600}
 .mm span{padding:2px 7px;border-radius:5px}
 .mp{background:rgba(59,130,246,.12);color:var(--ac2)}.mc2{background:rgba(249,115,22,.12);color:var(--org)}.mf{background:rgba(168,85,247,.12);color:var(--pur)}
-
 .eb{background:var(--bg);border-radius:10px;padding:10px;margin-bottom:8px;border:1px solid var(--brd)}
 .eb-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
 .eb h4{font-size:13px;font-weight:700}
 .rb{background:none;border:none;color:var(--red);cursor:pointer;font-size:16px;padding:2px}
-
 .es{text-align:center;padding:30px 16px;color:var(--t3)}
 .es-i{font-size:40px;margin-bottom:8px}
 .es p{font-size:13px}
-
 .streak{display:flex;align-items:center;gap:8px;padding:10px 14px;background:linear-gradient(135deg,rgba(249,115,22,.1),rgba(234,179,8,.1));border-radius:10px;border:1px solid rgba(249,115,22,.15);margin-bottom:12px}
 .streak .sn{font-size:26px;font-weight:800;color:var(--org)}
 .streak .stx{font-size:12px;color:var(--t2)}.streak .stx b{color:var(--org)}
-
 .tw{background:linear-gradient(135deg,rgba(59,130,246,.08),rgba(168,85,247,.08));border:1px solid rgba(59,130,246,.2);border-radius:14px;padding:14px;margin-bottom:12px}
 .tw h3{font-size:12px;color:var(--ac2);margin-bottom:4px;text-transform:uppercase;font-weight:700;letter-spacing:.5px}
 .tw .wn{font-size:18px;font-weight:800}
 .tw .el{margin-top:8px;font-size:12px;color:var(--t2);line-height:1.7}
-
 .dc{background:var(--bg);border-radius:10px;padding:12px;border:1px solid var(--brd);cursor:pointer;transition:.15s;margin-bottom:6px}
 .dc.today{border-color:var(--acc);background:rgba(59,130,246,.03)}
 .dc.rest{opacity:.6}
@@ -111,18 +94,14 @@ textarea.fi{resize:vertical;font-family:inherit}
 .dt{font-size:10px;padding:3px 8px;border-radius:5px;font-weight:600}
 .dt.wo{background:rgba(59,130,246,.12);color:var(--ac2)}.dt.re{background:rgba(100,116,139,.12);color:var(--t3)}
 .de{margin-top:6px;font-size:12px;color:var(--t2);line-height:1.6}
-
 .hm{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:14px}
 .hm-c{border-radius:10px;padding:10px;text-align:center;border:1px solid var(--brd);transition:.3s}
 .hm-c .hm-n{font-size:10px;font-weight:600;color:var(--t2);margin-top:4px}
 .hm-c .hm-v{font-size:18px}
 .hm-c .hm-s{font-size:11px;font-weight:700;margin-top:2px}
-
 .del{background:none;border:none;color:var(--t3);cursor:pointer;padding:4px;font-size:14px;border-radius:5px}
 .del:hover{color:var(--red)}
-
 .pr{display:inline-flex;align-items:center;gap:3px;background:rgba(234,179,8,.12);color:var(--yel);padding:2px 7px;border-radius:5px;font-size:10px;font-weight:700}
-
 .ach{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .ach-c{background:var(--bg2);border-radius:12px;padding:12px;border:1px solid var(--brd);text-align:center;transition:.2s}
 .ach-c.unlocked{border-color:var(--yel);background:rgba(234,179,8,.05)}
@@ -130,28 +109,84 @@ textarea.fi{resize:vertical;font-family:inherit}
 .ach-c .ach-i{font-size:28px;margin-bottom:4px}
 .ach-c .ach-n{font-size:11px;font-weight:700}
 .ach-c .ach-d{font-size:9px;color:var(--t3);margin-top:2px}
-
 .goal-c{background:var(--bg);border-radius:10px;padding:12px;margin-bottom:8px;border:1px solid var(--brd)}
 .goal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
 .goal-n{font-weight:700;font-size:13px}
 .goal-p{font-size:12px;color:var(--ac2);font-weight:700}
-
 .ws{background:linear-gradient(135deg,rgba(34,197,94,.06),rgba(59,130,246,.06));border:1px solid rgba(34,197,94,.15);border-radius:14px;padding:14px;margin-bottom:12px}
 .ws h3{font-size:12px;color:var(--grn);margin-bottom:8px;text-transform:uppercase;font-weight:700}
 .ws-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .ws-i{text-align:center}.ws-i .ws-v{font-size:18px;font-weight:800}.ws-i .ws-l{font-size:10px;color:var(--t3)}
-
 .rpe-sel{display:flex;gap:4px;flex-wrap:wrap}
 .rpe-b{width:32px;height:32px;border-radius:8px;border:1px solid var(--brd);background:var(--bg);color:var(--t2);font-size:12px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .rpe-b.on{background:var(--acc);color:#fff;border-color:var(--acc)}
-
 .chart-c{width:100%;height:180px;position:relative;margin-top:8px}
 canvas{width:100%!important;height:100%!important}
-
 .suggest{background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.2);border-radius:8px;padding:8px 10px;margin-top:6px;font-size:11px;color:var(--grn)}
+
+/* === SPIER BALANS === */
+.bal-pair{background:var(--bg2);border-radius:12px;padding:12px;margin-bottom:8px;border:1px solid var(--brd)}
+.bal-title{font-size:12px;font-weight:700;color:var(--t2);margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
+.bal-row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.bal-label{font-size:11px;font-weight:600;width:80px;flex-shrink:0}
+.bal-bar-wrap{flex:1;height:8px;background:var(--bg);border-radius:4px;overflow:hidden}
+.bal-bar{height:100%;border-radius:4px;transition:width .5s}
+.bal-count{font-size:11px;font-weight:700;width:28px;text-align:right;flex-shrink:0}
+.bal-verdict{margin-top:8px;padding:7px 10px;border-radius:8px;font-size:11px;line-height:1.5}
+.bal-ok{background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.2);color:var(--grn)}
+.bal-warn{background:rgba(249,115,22,.08);border:1px solid rgba(249,115,22,.2);color:var(--org)}
+.bal-bad{background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.2);color:var(--red)}
+.bal-score{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:linear-gradient(135deg,rgba(59,130,246,.08),rgba(168,85,247,.08));border:1px solid rgba(59,130,246,.15);border-radius:12px;margin-bottom:10px}
+.bal-score-n{font-size:32px;font-weight:800}
+.bal-score-l{font-size:11px;color:var(--t2)}
+.bal-score-r{text-align:right}
+
+/* === HERSTEL SCORE & ANALYSES === */
+.analyse-card{background:var(--bg2);border-radius:12px;padding:12px;margin-bottom:8px;border:1px solid var(--brd)}
+.analyse-title{font-size:12px;font-weight:700;color:var(--t2);margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
+.herstel-ring{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.ring-wrap{position:relative;width:72px;height:72px;flex-shrink:0}
+.ring-wrap svg{transform:rotate(-90deg)}
+.ring-txt{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center}
+.ring-txt .rv{font-size:18px;font-weight:800}
+.ring-txt .rl{font-size:8px;color:var(--t3)}
+.freq-item{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.freq-name{font-size:12px;font-weight:600;width:90px;flex-shrink:0}
+.freq-bar-wrap{flex:1;height:6px;background:var(--bg);border-radius:3px;overflow:hidden}
+.freq-bar{height:100%;border-radius:3px}
+.freq-tag{font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px;flex-shrink:0}
+.stag-warn{background:rgba(249,115,22,.12);color:var(--org)}
+.stag-ok{background:rgba(34,197,94,.12);color:var(--grn)}
+.stag-low{background:rgba(100,116,139,.12);color:var(--t3)}
+.stag-alarm{background:rgba(239,68,68,.12);color:var(--red)}
+
+/* === WORKOUT SAMENVATTING MODAL === */
+#sumMo .mc{max-height:90vh}
+.sum-stat{text-align:center;padding:8px}
+.sum-stat .sv{font-size:22px;font-weight:800}
+.sum-stat .sl{font-size:10px;color:var(--t3);margin-top:2px}
+.sum-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:12px}
+.sum-ex{background:var(--bg);border-radius:8px;padding:8px;margin-bottom:6px;border:1px solid var(--brd)}
+.sum-ex h4{font-size:12px;font-weight:700;color:var(--ac2);margin-bottom:4px}
+.sum-set{font-size:11px;color:var(--t2)}
+
+/* === ZOEKBALK === */
+.search-wrap{position:relative;margin-bottom:10px}
+.search-wrap input{padding-left:34px}
+.search-ico{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:14px;pointer-events:none}
+
+/* === STORAGE STATUS BANNER === */
+#storageBanner{display:none;background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.3);border-radius:10px;padding:12px;margin-bottom:12px;font-size:12px;color:var(--red);line-height:1.6}
+#storageBanner b{display:block;margin-bottom:4px;font-size:13px}
+
+/* === OPGESLAGEN TOAST === */
+#saveToast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--grn);color:#fff;padding:8px 18px;border-radius:20px;font-size:13px;font-weight:700;z-index:9999;opacity:0;transition:all .3s;pointer-events:none;white-space:nowrap}
+#saveToast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 </head>
 <body>
+
+<div id="saveToast">✅ Opgeslagen!</div>
 
 <div class="hdr">
  <div><h1>💪 FitTrack Pro</h1><div class="hdr-d" id="hDate"></div></div>
@@ -160,6 +195,7 @@ canvas{width:100%!important;height:100%!important}
 
 <!-- ==================== HOME ==================== -->
 <div class="pg on" id="pgHome">
+ <div id="storageBanner"><b>⚠️ Opslaan werkt niet!</b>Je browser blokkeert localStorage. Mogelijke oorzaken:<br>• Je gebruikt Privémodus/Incognito<br>• Je opent het bestand lokaal (file://) — upload naar GitHub Pages<br>• Browser-instellingen blokkeren cookies/opslag<br>Zet je browser uit privémodus of open de site via GitHub Pages (https://...).</div>
  <div class="streak" id="streakBox"><div class="sn" id="streakN">0</div><div class="stx"><b>Dagen streak!</b><br>Blijf doorgaan 🔥</div></div>
  <div id="todayWO"></div>
  <div id="weekSummary"></div>
@@ -170,15 +206,15 @@ canvas{width:100%!important;height:100%!important}
   <div class="sc pu"><div class="ico">🏆</div><div class="val" id="sPR">0</div><div class="lbl">Personal Records</div></div>
  </div>
  <div class="st">💾 Data Backup</div>
-<div class="cd">
- <p style="font-size:12px;color:var(--t2);margin-bottom:10px">Exporteer je data als backup zodat je niks kwijtraakt. Importeer om te herstellen.</p>
- <div class="fr">
-  <button class="btn bo" onclick="exportData()">📤 Exporteren</button>
-  <button class="btn bo" onclick="document.getElementById('importFile').click()">📥 Importeren</button>
+ <div class="cd">
+  <p style="font-size:12px;color:var(--t2);margin-bottom:10px">Exporteer je data als backup zodat je niks kwijtraakt. Importeer om te herstellen.</p>
+  <div class="fr">
+   <button class="btn bo" onclick="exportData()">📤 Exporteren</button>
+   <button class="btn bo" onclick="document.getElementById('importFile').click()">📥 Importeren</button>
+  </div>
+  <input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(event)">
+  <div id="lastBackup" style="font-size:10px;color:var(--t3);margin-top:8px"></div>
  </div>
- <input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(event)">
- <div id="lastBackup" style="font-size:10px;color:var(--t3);margin-top:8px"></div>
-</div>
  <div class="st">📊 Recente Activiteit</div>
  <div id="recentAct"></div>
 </div>
@@ -202,6 +238,7 @@ canvas{width:100%!important;height:100%!important}
  <div class="st">📋 Templates</div>
  <div id="tplList"></div>
  <div class="st">📜 Workout Geschiedenis</div>
+ <div class="search-wrap"><span class="search-ico">🔍</span><input class="fi" id="woSearch" placeholder="Zoek op naam of oefening..." oninput="rWorkout()"></div>
  <div id="woHistory"></div>
 </div>
 
@@ -269,6 +306,14 @@ canvas{width:100%!important;height:100%!important}
  <div id="prList"></div>
  <div class="st">📊 Volume per Oefening</div>
  <div id="volList"></div>
+ <div class="st">⚖️ Spier Balans Analyse</div>
+ <div id="muscleBalance"></div>
+ <div class="st">😴 Herstel Score</div>
+ <div id="herstelScore"></div>
+ <div class="st">🎯 Trainingsfrequentie per Spier</div>
+ <div id="freqAnalyse"></div>
+ <div class="st">🔁 Progressie Stagnatie</div>
+ <div id="stagnatieAlarm"></div>
 </div>
 
 <!-- ==================== DOELEN & ACHIEVEMENTS ==================== -->
@@ -310,6 +355,19 @@ canvas{width:100%!important;height:100%!important}
  </div>
 </div>
 
+<!-- Workout Samenvatting Modal -->
+<div class="mo" id="sumMo">
+ <div class="mc">
+  <div class="mh"></div>
+  <div class="mt">🎉 Workout Voltooid!</div>
+  <div class="sum-grid" id="sumStats"></div>
+  <div style="font-size:12px;font-weight:700;color:var(--t2);margin-bottom:8px">Oefeningen</div>
+  <div id="sumExList"></div>
+  <div id="sumPR" style="margin-top:8px"></div>
+  <button class="btn bp" onclick="closeMo('sumMo')" style="margin-top:12px">💪 Sluiten</button>
+ </div>
+</div>
+
 <div class="mo" id="goalMo">
  <div class="mc">
   <div class="mh"></div><div class="mt">🎯 Doel Toevoegen</div>
@@ -334,12 +392,51 @@ canvas{width:100%!important;height:100%!important}
 </nav>
 
 <script>
-// ====================== STORAGE ======================
+// ====================== STORAGE (met foutafhandeling) ======================
 const K={w:'ft_wo',m:'ft_ml',s:'ft_sc',g:'ft_gl',p:'ft_pr',b:'ft_bw',t:'ft_tp',go:'ft_go'};
-const gd=k=>{try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}};
-const sd=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
-const gg=()=>{try{return JSON.parse(localStorage.getItem(K.g))||{cal:2500,pro:150,car:300,fat:80}}catch(e){return{cal:2500,pro:150,car:300,fat:80}}};
-const gs=()=>{try{return JSON.parse(localStorage.getItem(K.s))||{}}catch(e){return{}}};
+
+// Test of localStorage werkt bij opstarten
+let storageOK = false;
+function testStorage(){
+ try{
+  localStorage.setItem('ft_test','1');
+  if(localStorage.getItem('ft_test')==='1'){
+   localStorage.removeItem('ft_test');
+   storageOK=true;
+   return true;
+  }
+ }catch(e){}
+ storageOK=false;
+ return false;
+}
+
+function gd(k){
+ try{return JSON.parse(localStorage.getItem(k))||[]}catch(e){return[]}
+}
+function sd(k,v){
+ try{
+  localStorage.setItem(k,JSON.stringify(v));
+  return true;
+ }catch(e){
+  console.error('Opslaan mislukt voor',k,e);
+  showStorageError();
+  return false;
+ }
+}
+function gg(){try{return JSON.parse(localStorage.getItem(K.g))||{cal:2500,pro:150,car:300,fat:80}}catch(e){return{cal:2500,pro:150,car:300,fat:80}}}
+function gs(){try{return JSON.parse(localStorage.getItem(K.s))||{}}catch(e){return{}}}
+
+function showStorageError(){
+ document.getElementById('storageBanner').style.display='block';
+}
+
+// Toast melding bij succesvol opslaan
+function showToast(msg){
+ const t=document.getElementById('saveToast');
+ t.textContent=msg||'✅ Opgeslagen!';
+ t.classList.add('show');
+ setTimeout(()=>t.classList.remove('show'),2000);
+}
 
 // ====================== DATES ======================
 const DN=['Zondag','Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag'];
@@ -384,22 +481,22 @@ function rHome(){
  const now=new Date();
  document.getElementById('hDate').textContent=fdf(now.toISOString());
  document.getElementById('hTime').textContent=now.toLocaleTimeString('nl',{hour:'2-digit',minute:'2-digit'});
- 
+
  const wo=gd(K.w),ws=wkStart();
  document.getElementById('sW').textContent=wo.filter(w=>w.date>=ws).length;
- 
+
  const ml=gd(K.m).filter(m=>m.date===td());
  document.getElementById('sC').textContent=ml.reduce((s,m)=>s+(m.cal||0),0);
  document.getElementById('sP').textContent=ml.reduce((s,m)=>s+(m.pro||0),0)+'g';
  document.getElementById('sPR').textContent=Object.keys(calcPRs()).length;
- 
+
  // Streak
  const dates=[...new Set(wo.map(w=>w.date))].sort().reverse();
  let streak=0,ck=new Date();
  if(!dates.includes(td()))ck.setDate(ck.getDate()-1);
  for(let i=0;i<365;i++){if(dates.includes(ck.toISOString().split('T')[0])){streak++;ck.setDate(ck.getDate()-1)}else break}
  document.getElementById('streakN').textContent=streak;
- 
+
  // Today workout
  const sch=gs(),ti=now.getDay(),ts=sch[ti],sec=document.getElementById('todayWO');
  if(ts&&ts.type==='workout'){
@@ -413,14 +510,13 @@ function rHome(){
  const wml=gd(K.m).filter(m=>m.date>=ws);
  const tvol=wwo.reduce((s,w)=>s+w.exercises.reduce((s2,e)=>s2+e.sets.reduce((s3,st)=>s3+st.w*st.r,0),0),0);
  const avgPro=wml.length?Math.round(wml.reduce((s,m)=>s+(m.pro||0),0)/7):0;
- const wsDiv=document.getElementById('weekSummary');
- wsDiv.innerHTML=`<div class="ws"><h3>📊 Week Samenvatting</h3><div class="ws-g">
+ document.getElementById('weekSummary').innerHTML=`<div class="ws"><h3>📊 Week Samenvatting</h3><div class="ws-g">
   <div class="ws-i"><div class="ws-v">${wwo.length}</div><div class="ws-l">Workouts</div></div>
   <div class="ws-i"><div class="ws-v">${Math.round(tvol/1000)}k</div><div class="ws-l">Volume (kg)</div></div>
   <div class="ws-i"><div class="ws-v">${avgPro}g</div><div class="ws-l">Gem. eiwit/dag</div></div>
   <div class="ws-i"><div class="ws-v">${Object.keys(calcPRs()).length}</div><div class="ws-l">PR's</div></div>
  </div></div>`;
- 
+
  // Recent
  const rec=[...wo].sort((a,b)=>b.ts-a.ts).slice(0,5);
  const rd=document.getElementById('recentAct');
@@ -441,8 +537,6 @@ function addEx(){
   <div class="fr" style="margin-top:4px"><button class="btn bo bsm" onclick="addSet(${id})" style="width:100%">+ Set</button><div class="fg" style="margin:0"><label class="fl">RPE</label><div class="rpe-sel" id="rpe-${id}">${[6,7,7.5,8,8.5,9,9.5,10].map(r=>`<button class="rpe-b" onclick="selRPE(${id},${r},this)">${r}</button>`).join('')}</div></div></div>`;
  document.getElementById('exList').appendChild(d);
  setC[id]=0;addSet(id);addSet(id);addSet(id);
- 
- // Progressive overload suggestion
  document.getElementById('en-'+id).addEventListener('blur',function(){showSuggestion(id,this.value)});
 }
 
@@ -451,9 +545,7 @@ function showSuggestion(id,name){
  const wo=gd(K.w);const n=name.toLowerCase().trim();
  let last=null;
  for(let i=wo.length-1;i>=0;i--){
-  for(const e of wo[i].exercises){
-   if(e.name.toLowerCase().trim()===n){last=e;break}
-  }
+  for(const e of wo[i].exercises){if(e.name.toLowerCase().trim()===n){last=e;break}}
   if(last)break;
  }
  const div=document.getElementById('suggest-'+id);
@@ -496,30 +588,24 @@ function saveWorkout(){
   if(sets.length)exercises.push({name:nm,sets,rpe});
  });
  if(!exercises.length)return alert('Voeg minimaal één oefening toe!');
- 
+
  const wo={id:Date.now(),name,date:td(),ts:Date.now(),exercises,notes};
- const all=gd(K.w);all.push(wo);sd(K.w,all);
- 
- // Check PRs
- checkPRs(wo,all.filter(w=>w.id!==wo.id));
- // Check achievements
- checkAch();
- 
- document.getElementById('woName').value='';document.getElementById('woNotes').value='';
- document.getElementById('exList').innerHTML='';exC=0;setC={};
- alert('✅ Workout opgeslagen!');rWorkout();
+ const all=gd(K.w);all.push(wo);
+ if(sd(K.w,all)){
+  checkPRs(wo,all.filter(w=>w.id!==wo.id));
+  checkAch();
+  document.getElementById('woName').value='';document.getElementById('woNotes').value='';
+  document.getElementById('exList').innerHTML='';exC=0;setC={};
+  showWorkoutSummary(wo, all.filter(w=>w.id!==wo.id));
+  rWorkout();
+ }
 }
 
 function checkPRs(wo,prev){
  let newPR=[];
  wo.exercises.forEach(e=>{
   const n=e.name.toLowerCase().trim();let pm=0;
-  prev.forEach
-(pw=>{
-   pw.exercises.forEach(pe=>{
-    if(pe.name.toLowerCase().trim()===n)pe.sets.forEach(s=>{if(s.w>pm)pm=s.w});
-   });
-  });
+  prev.forEach(pw=>{pw.exercises.forEach(pe=>{if(pe.name.toLowerCase().trim()===n)pe.sets.forEach(s=>{if(s.w>pm)pm=s.w})})});
   const cm=Math.max(...e.sets.map(s=>s.w));
   if(cm>pm&&pm>0)newPR.push(`${e.name}: ${cm}kg (was ${pm}kg)`);
  });
@@ -530,9 +616,7 @@ function calcPRs(){
  const wo=gd(K.w),prs={};
  wo.forEach(w=>{w.exercises.forEach(e=>{
   const n=e.name.toLowerCase().trim();
-  e.sets.forEach(s=>{
-   if(!prs[n]||s.w>prs[n].w)prs[n]={w:s.w,r:s.r,date:w.date,name:e.name};
-  });
+  e.sets.forEach(s=>{if(!prs[n]||s.w>prs[n].w)prs[n]={w:s.w,r:s.r,date:w.date,name:e.name}});
  })});
  return prs;
 }
@@ -543,21 +627,20 @@ function deleteWO(id){
 }
 
 function rWorkout(){
- // Templates dropdown
  const tpls=gd(K.t);
  const sel=document.getElementById('tplSelect');
  sel.innerHTML='<option value="">-- Kies template --</option>'+tpls.map((t,i)=>`<option value="${i}">${t.name}</option>`).join('');
- 
- // Template list
+
  const tDiv=document.getElementById('tplList');
  if(!tpls.length)tDiv.innerHTML='<div class="es"><div class="es-i">📋</div><p>Nog geen templates</p></div>';
  else tDiv.innerHTML=tpls.map((t,i)=>`<div class="li"><div class="li-h"><div class="li-t">${t.name}</div><button class="del" onclick="delTpl(${i})">🗑️</button></div><div class="li-s">${t.exercises.map(e=>`<span class="stag">${e}</span>`).join('')}</div></div>`).join('');
- 
- // History
+
  const wo=[...gd(K.w)].sort((a,b)=>b.ts-a.ts);
+ const q=(document.getElementById('woSearch')?.value||'').toLowerCase().trim();
+ const filtered=q?wo.filter(w=>w.name.toLowerCase().includes(q)||w.exercises.some(e=>e.name.toLowerCase().includes(q))):wo;
  const hDiv=document.getElementById('woHistory');
- if(!wo.length){hDiv.innerHTML='<div class="es"><div class="es-i">🏋️</div><p>Nog geen workouts</p></div>';return}
- hDiv.innerHTML=wo.map(w=>`<div class="li"><div class="li-h"><div><div class="li-t">${w.name}</div><div class="li-d">${fdf(w.date)}</div></div><button class="del" onclick="deleteWO(${w.id})">🗑️</button></div>
+ if(!filtered.length){hDiv.innerHTML=`<div class="es"><div class="es-i">🏋️</div><p>${q?'Geen resultaten voor "'+q+'"':'Nog geen workouts'}</p></div>`;return}
+ hDiv.innerHTML=filtered.map(w=>`<div class="li"><div class="li-h"><div><div class="li-t">${w.name}</div><div class="li-d">${fdf(w.date)}</div></div><button class="del" onclick="deleteWO(${w.id})">🗑️</button></div>
   ${w.notes?`<div style="font-size:11px;color:var(--t3);margin-bottom:6px;font-style:italic">📝 ${w.notes}</div>`:''}
   ${w.exercises.map(e=>`<div style="margin-top:6px"><div style="font-size:12px;font-weight:600;color:var(--ac2)">${e.name} ${e.rpe?`<span style="color:var(--org);font-size:10px">RPE ${e.rpe}</span>`:''}</div><div class="li-s">${e.sets.map((s,i)=>`<span class="stag">Set ${i+1}: ${s.w}kg × ${s.r}</span>`).join('')}</div></div>`).join('')}
  </div>`).join('');
@@ -574,8 +657,8 @@ function saveAsTemplate(){
   if(en&&en.value.trim())exercises.push(en.value.trim());
  });
  if(!exercises.length)return alert('Voeg eerst oefeningen toe!');
- const tpls=gd(K.t);tpls.push({name,exercises});sd(K.t,tpls);
- alert('✅ Template opgeslagen!');rWorkout();
+ const tpls=gd(K.t);tpls.push({name,exercises});
+ if(sd(K.t,tpls)){showToast('📋 Template opgeslagen!');rWorkout()}
 }
 
 function loadTemplate(){
@@ -584,11 +667,7 @@ function loadTemplate(){
  const tpls=gd(K.t);const tpl=tpls[idx];if(!tpl)return;
  document.getElementById('woName').value=tpl.name;
  document.getElementById('exList').innerHTML='';exC=0;setC={};
- tpl.exercises.forEach(name=>{
-  addEx();
-  document.getElementById('en-'+exC).value=name;
-  showSuggestion(exC,name);
- });
+ tpl.exercises.forEach(name=>{addEx();document.getElementById('en-'+exC).value=name;showSuggestion(exC,name)});
 }
 
 function delTpl(i){
@@ -602,13 +681,10 @@ let editDay=null;
 function rSchema(){
  const sch=gs(),tdy=new Date().getDay();
  const order=[1,2,3,4,5,6,0];
- const grid=document.getElementById('weekGrid');
- grid.innerHTML=order.map(di=>{
+ document.getElementById('weekGrid').innerHTML=order.map(di=>{
   const d=sch[di],isT=di===tdy,isR=d?.type==='rest';
   return`<div class="dc ${isT?'today':''} ${isR?'rest':''}" onclick="openSch(${di})"><div class="dc-h"><div class="dn">${isT?'📍 ':''}${DN[di]}</div>${d?`<div class="dt ${d.type==='workout'?'wo':'re'}">${d.type==='workout'?'💪 Workout':'😴 Rust'}</div>`:'<div class="dt re">Niet ingesteld</div>'}</div>${d?.type==='workout'?`<div style="font-size:13px;font-weight:600;margin-top:4px">${d.name||''}</div><div class="de">${(d.ex||'').split('\n').filter(e=>e.trim()).map(e=>'• '+e).join('<br>')}</div>`:''}</div>`;
  }).join('');
- 
- // Heatmap from schedule
  buildHeatmap();
 }
 
@@ -617,36 +693,24 @@ function buildHeatmap(){
  const muscles={};
  const allMuscles=['Borst','Rug','Schouders','Biceps','Triceps','Quads','Hamstrings','Glutes','Core','Kuiten'];
  allMuscles.forEach(m=>muscles[m]=0);
- 
- // Count from schedule
  Object.values(sch).forEach(day=>{
   if(day&&day.type==='workout'&&day.ex){
    day.ex.split('\n').forEach(line=>{
-    const name=line.replace(/\d+[x×]\d+/g,'').trim();
-    getMuscles(name).forEach(m=>{if(muscles[m]!==undefined)muscles[m]++});
+    getMuscles(line.replace(/\d+[x×]\d+/g,'').trim()).forEach(m=>{if(muscles[m]!==undefined)muscles[m]++});
    });
   }
  });
- 
- // Also count from actual workouts this week
  const wo=gd(K.w).filter(w=>w.date>=wkStart());
- wo.forEach(w=>{
-  w.exercises.forEach(e=>{
-   getMuscles(e.name).forEach(m=>{if(muscles[m]!==undefined)muscles[m]+=2});
-  });
- });
- 
+ wo.forEach(w=>{w.exercises.forEach(e=>{getMuscles(e.name).forEach(m=>{if(muscles[m]!==undefined)muscles[m]+=2})})});
  const max=Math.max(...Object.values(muscles),1);
- const hmDiv=document.getElementById('heatmap');
- hmDiv.innerHTML=allMuscles.map(m=>{
-  const v=muscles[m];
-  const pct=v/max;
+ const icons={'Borst':'🫁','Rug':'🔙','Schouders':'🔝','Biceps':'💪','Triceps':'🦾','Quads':'🦵','Hamstrings':'🦿','Glutes':'🍑','Core':'🎯','Kuiten':'🦶'};
+ document.getElementById('heatmap').innerHTML=allMuscles.map(m=>{
+  const v=muscles[m],pct=v/max;
   let color,bg;
   if(pct===0){color='var(--t3)';bg='var(--bg2)'}
   else if(pct<0.3){color='var(--grn)';bg='rgba(34,197,94,.1)'}
   else if(pct<0.6){color='var(--org)';bg='rgba(249,115,22,.15)'}
   else{color='var(--red)';bg='rgba(239,68,68,.15)'}
-  const icons={'Borst':'🫁','Rug':'🔙','Schouders':'🔝','Biceps':'💪','Triceps':'🦾','Quads':'🦵','Hamstrings':'🦿','Glutes':'🍑','Core':'🎯','Kuiten':'🦶'};
   return`<div class="hm-c" style="background:${bg};border-color:${pct>0?color:'var(--brd)'}"><div class="hm-v">${icons[m]||'💪'}</div><div class="hm-n">${m}</div><div class="hm-s" style="color:${color}">${v>0?v+'x':'—'}</div></div>`;
  }).join('');
 }
@@ -666,8 +730,7 @@ function saveSch(){
  const sch=gs();
  const type=document.getElementById('schType').value;
  sch[editDay]={type,name:type==='workout'?document.getElementById('schName').value.trim():'',ex:type==='workout'?document.getElementById('schEx').value.trim():''};
- localStorage.setItem(K.s,JSON.stringify(sch));
- closeMo('schMo');rSchema();
+ if(sd(K.s,sch)){showToast('📅 Schema opgeslagen!');closeMo('schMo');rSchema()}
 }
 
 // ====================== VOEDING ======================
@@ -677,23 +740,21 @@ function rFood(){
  document.getElementById('gPro').value=g.pro;
  document.getElementById('gCar').value=g.car;
  document.getElementById('gFat').value=g.fat;
- 
+
  const ml=gd(K.m).filter(m=>m.date===td());
  const t={cal:ml.reduce((s,m)=>s+(m.cal||0),0),pro:ml.reduce((s,m)=>s+(m.pro||0),0),car:ml.reduce((s,m)=>s+(m.car||0),0),fat:ml.reduce((s,m)=>s+(m.fat||0),0)};
- 
+
  updBar('cal',t.cal,g.cal,'kcal');
  updBar('pro',t.pro,g.pro,'g');
  updBar('car',t.car,g.car,'g');
  updBar('fat',t.fat,g.fat,'g');
  document.getElementById('calBadge').textContent=t.cal+' kcal';
- 
- // Meals list
+
  const types={ontbijt:'🌅',lunch:'☀️',diner:'🌙',snack:'🍎',shake:'🥤'};
  const mDiv=document.getElementById('mealList');
  if(!ml.length)mDiv.innerHTML='<div class="es"><div class="es-i">🍽️</div><p>Nog geen maaltijden vandaag</p></div>';
  else mDiv.innerHTML=ml.map(m=>`<div class="mi"><div><h4>${types[m.type]||'🍽️'} ${m.name}</h4><p>${m.cal} kcal</p></div><div style="display:flex;align-items:center;gap:6px"><div class="mm"><span class="mp">P:${m.pro}g</span><span class="mc2">C:${m.car}g</span><span class="mf">F:${m.fat}g</span></div><button class="del" onclick="delMeal(${m.id})">🗑️</button></div></div>`).join('');
- 
- // Food history
+
  buildFoodHist();
 }
 
@@ -711,10 +772,11 @@ function saveMeal(){
   pro:parseInt(document.getElementById('mlPro').value)||0,
   car:parseInt(document.getElementById('mlCar').value)||0,
   fat:parseInt(document.getElementById('mlFat').value)||0};
- const all=gd(K.m);all.push(meal);sd(K.m,all);
- document.getElementById('mlName').value='';document.getElementById('mlCal').value='';
- document.getElementById('mlPro').value='';document.getElementById('mlCar').value='';document.getElementById('mlFat').value='';
- closeMo('mealMo');rFood();
+ const all=gd(K.m);all.push(meal);
+ if(sd(K.m,all)){
+  ['mlName','mlCal','mlPro','mlCar','mlFat'].forEach(id=>document.getElementById(id).value='');
+  closeMo('mealMo');showToast('🍽️ Maaltijd opgeslagen!');rFood();
+ }
 }
 
 function delMeal(id){
@@ -724,7 +786,8 @@ function delMeal(id){
 
 function saveGoals(){
  const g={cal:parseInt(document.getElementById('gCal').value)||2500,pro:parseInt(document.getElementById('gPro').value)||150,car:parseInt(document.getElementById('gCar').value)||300,fat:parseInt(document.getElementById('gFat').value)||80};
- localStorage.setItem(K.g,JSON.stringify(g));rFood();
+ if(sd(K.g,JSON.stringify(g)))showToast('⚙️ Doelen opgeslagen!');
+ rFood();
 }
 
 function buildFoodHist(){
@@ -732,9 +795,7 @@ function buildFoodHist(){
  const dates=[...new Set(ml.map(m=>m.date))].sort().reverse().slice(0,7);
  const tabsDiv=document.getElementById('foodHistTabs');
  const histDiv=document.getElementById('foodHist');
- 
  if(!dates.length){histDiv.innerHTML='<div class="es"><p>Nog geen voedingsgeschiedenis</p></div>';tabsDiv.innerHTML='';return}
- 
  tabsDiv.innerHTML=dates.map((d,i)=>`<button class="tab ${i===0?'on':''}" onclick="showFoodDay('${d}',this)">${fd(d)}</button>`).join('');
  showFoodDay(dates[0]);
 }
@@ -742,116 +803,73 @@ function buildFoodHist(){
 function showFoodDay(date,btn){
  if(btn){document.querySelectorAll('#foodHistTabs .tab').forEach(t=>t.classList.remove('on'));btn.classList.add('on')}
  const ml=gd(K.m).filter(m=>m.date===date);
- const g=gg();
  const t={cal:ml.reduce((s,m)=>s+(m.cal||0),0),pro:ml.reduce((s,m)=>s+(m.pro||0),0),car:ml.reduce((s,m)=>s+(m.car||0),0),fat:ml.reduce((s,m)=>s+(m.fat||0),0)};
  const types={ontbijt:'🌅',lunch:'☀️',diner:'🌙',snack:'🍎',shake:'🥤'};
- document.getElementById('foodHist').innerHTML=`
-  <div class="cd" style="margin-top:8px">
-   <div style="font-size:12px;font-weight:700;margin-bottom:8px">${fdf(date)}</div>
-   <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:6px;text-align:center;margin-bottom:8px">
-    <div><div style="font-size:16px;font-weight:800;color:var(--grn)">${t.cal}</div><div style="font-size:9px;color:var(--t3)">kcal</div></div>
-    <div><div style="font-size:16px;font-weight:800;color:var(--acc)">${t.pro}g</div><div style="font-size:9px;color:var(--t3)">eiwit</div></div>
-    <div><div style="font-size:16px;font-weight:800;color:var(--org)">${t.car}g</div><div style="font-size:9px;color:var(--t3)">carbs</div></div>
-    <div><div style="font-size:16px;font-weight:800;color:var(--pur)">${t.fat}g</div><div style="font-size:9px;color:var(--t3)">vet</div></div>
-   </div>
-   ${ml.map(m=>`<div class="mi"><div><h4>${types[m.type]||'🍽️'} ${m.name}</h4><p>${m.cal}kcal • P:${m.pro}g C:${m.car}g F:${m.fat}g</p></div></div>`).join('')}
-  </div>`;
+ document.getElementById('foodHist').innerHTML=`<div class="cd" style="margin-top:8px">
+  <div style="font-size:12px;font-weight:700;margin-bottom:8px">${fdf(date)}</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:6px;text-align:center;margin-bottom:8px">
+   <div><div style="font-size:16px;font-weight:800;color:var(--grn)">${t.cal}</div><div style="font-size:9px;color:var(--t3)">kcal</div></div>
+   <div><div style="font-size:16px;font-weight:800;color:var(--acc)">${t.pro}g</div><div style="font-size:9px;color:var(--t3)">eiwit</div></div>
+   <div><div style="font-size:16px;font-weight:800;color:var(--org)">${t.car}g</div><div style="font-size:9px;color:var(--t3)">carbs</div></div>
+   <div><div style="font-size:16px;font-weight:800;color:var(--pur)">${t.fat}g</div><div style="font-size:9px;color:var(--t3)">vet</div></div>
+  </div>
+  ${ml.map(m=>`<div class="mi"><div><h4>${types[m.type]||'🍽️'} ${m.name}</h4><p>${m.cal}kcal • P:${m.pro}g C:${m.car}g F:${m.fat}g</p></div></div>`).join('')}
+ </div>`;
 }
 
 // ====================== PROGRESS ======================
 function rProg(){
- // Body weight chart
  drawBWChart();
- 
- // Exercise tabs
  const wo=gd(K.w);
  const exNames=[...new Set(wo.flatMap(w=>w.exercises.map(e=>e.name)))];
  const tabsDiv=document.getElementById('progTabs');
  tabsDiv.innerHTML=exNames.map((n,i)=>`<button class="tab ${i===0?'on':''}" onclick="drawProgChart('${n.replace(/'/g,"\\'")}',this)">${n}</button>`).join('');
  if(exNames.length)drawProgChart(exNames[0]);
- 
- // PRs
+
  const prs=calcPRs();
  const prDiv=document.getElementById('prList');
  const prArr=Object.values(prs).sort((a,b)=>b.w-a.w);
  if(!prArr.length)prDiv.innerHTML='<div class="es"><div class="es-i">🏆</div><p>Nog geen records</p></div>';
  else prDiv.innerHTML=prArr.map(p=>`<div class="li"><div class="li-h"><div class="li-t">${p.name}</div><span class="pr">🏆 PR</span></div><div style="font-size:13px;color:var(--ac2);font-weight:700">${p.w}kg × ${p.r} reps</div><div class="li-d">${fd(p.date)} • Est. 1RM: ${Math.round(p.w*(1+p.r/30))}kg</div></div>`).join('');
- 
- // Volume
+
  const volMap={};
- wo.forEach(w=>{w.exercises.forEach(e=>{
-  const n=e.name;
-  const vol=e.sets.reduce((s,st)=>s+st.w*st.r,0);
-  if(!volMap[n])volMap[n]={name:n,vol:0,sets:0};
-  volMap[n].vol+=vol;volMap[n].sets+=e.sets.length;
- })});
+ wo.forEach(w=>{w.exercises.forEach(e=>{const n=e.name,vol=e.sets.reduce((s,st)=>s+st.w*st.r,0);if(!volMap[n])volMap[n]={name:n,vol:0,sets:0};volMap[n].vol+=vol;volMap[n].sets+=e.sets.length})});
  const vDiv=document.getElementById('volList');
  const vArr=Object.values(volMap).sort((a,b)=>b.vol-a.vol);
  if(!vArr.length)vDiv.innerHTML='<div class="es"><p>Nog geen data</p></div>';
  else vDiv.innerHTML=vArr.map(v=>`<div class="li"><div class="li-h"><div class="li-t">${v.name}</div><div style="font-size:13px;font-weight:700;color:var(--ac2)">${Math.round(v.vol/1000)}k kg</div></div><div class="li-d">Totaal ${v.sets} sets • ${Math.round(v.vol)} kg volume</div></div>`).join('');
+
+ renderMuscleBalance();
+ renderHerstelScore();
+ renderFreqAnalyse();
+ renderStagnatieAlarm();
 }
 
 function saveBW(){
  const val=parseFloat(document.getElementById('bwInput').value);
  if(!val||val<20||val>300)return alert('Vul een geldig gewicht in!');
- const all=gd(K.b);all.push({date:td(),w:val,ts:Date.now()});sd(K.b,all);
- document.getElementById('bwInput').value='';
- alert('✅ Gewicht opgeslagen!');drawBWChart();checkAch();
+ const all=gd(K.b);all.push({date:td(),w:val,ts:Date.now()});
+ if(sd(K.b,all)){document.getElementById('bwInput').value='';showToast('⚖️ Gewicht opgeslagen!');drawBWChart();checkAch()}
 }
 
 function drawBWChart(){
  const canvas=document.getElementById('bwChart');
  const ctx=canvas.getContext('2d');
  const rect=canvas.parentElement.getBoundingClientRect();
- canvas.width=rect.width*2;canvas.height=360;
- ctx.scale(2,2);
+ canvas.width=rect.width*2;canvas.height=360;ctx.scale(2,2);
  const W=rect.width,H=180;
- 
  const data=gd(K.b).sort((a,b)=>a.date.localeCompare(b.date)).slice(-30);
  ctx.clearRect(0,0,W,H);
- 
- if(data.length<2){
-  ctx.fillStyle='#64748b';ctx.font='13px -apple-system';ctx.textAlign='center';
-  ctx.fillText('Log minimaal 2x je gewicht',W/2,H/2);return;
- }
- 
- const vals=data.map(d=>d.w);
- const min=Math.min(...vals)-2,max=Math.max(...vals)+2;
- const pad={t:20,b:30,l:40,r:10};
- const cW=W-pad.l-pad.r,cH=H-pad.t-pad.b;
- 
- // Grid
+ if(data.length<2){ctx.fillStyle='#64748b';ctx.font='13px -apple-system';ctx.textAlign='center';ctx.fillText('Log minimaal 2x je gewicht',W/2,H/2);return}
+ const vals=data.map(d=>d.w),min=Math.min(...vals)-2,max=Math.max(...vals)+2;
+ const pad={t:20,b:30,l:40,r:10},cW=W-pad.l-pad.r,cH=H-pad.t-pad.b;
  ctx.strokeStyle='#1e293b';ctx.lineWidth=0.5;
- for(let i=0;i<=4;i++){
-  const y=pad.t+cH*(i/4);
-  ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke();
-  ctx.fillStyle='#64748b';ctx.font='10px -apple-system';ctx.textAlign='right';
-  ctx.fillText((max-(max-min)*(i/4)).toFixed(1),pad.l-5,y+3);
- }
- 
- // Line
+ for(let i=0;i<=4;i++){const y=pad.t+cH*(i/4);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke();ctx.fillStyle='#64748b';ctx.font='10px -apple-system';ctx.textAlign='right';ctx.fillText((max-(max-min)*(i/4)).toFixed(1),pad.l-5,y+3)}
  ctx.beginPath();ctx.strokeStyle='#3b82f6';ctx.lineWidth=2;
- data.forEach((d,i)=>{
-  const x=pad.l+(i/(data.length-1))*cW;
-  const y=pad.t+(1-(d.w-min)/(max-min))*cH;
-  i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
- });
- ctx.stroke();
- 
- // Dots
- data.forEach((d,i)=>{
-  const x=pad.l+(i/(data.length-1))*cW;
-  const y=pad.t+(1-(d.w-min)/(max-min))*cH;
-  ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fillStyle='#3b82f6';ctx.fill();
- });
- 
- // Labels
+ data.forEach((d,i)=>{const x=pad.l+(i/(data.length-1))*cW,y=pad.t+(1-(d.w-min)/(max-min))*cH;i===0?ctx.moveTo(x,y):ctx.lineTo(x,y)});ctx.stroke();
+ data.forEach((d,i)=>{const x=pad.l+(i/(data.length-1))*cW,y=pad.t+(1-(d.w-min)/(max-min))*cH;ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fillStyle='#3b82f6';ctx.fill()});
  ctx.fillStyle='#64748b';ctx.font='9px -apple-system';ctx.textAlign='center';
- [0,Math.floor(data.length/2),data.length-1].forEach(i=>{
-  if(!data[i])return;
-  const x=pad.l+(i/(data.length-1))*cW;
-  ctx.fillText(fd(data[i].date),x,H-5);
- });
+ [0,Math.floor(data.length/2),data.length-1].forEach(i=>{if(!data[i])return;const x=pad.l+(i/(data.length-1))*cW;ctx.fillText(fd(data[i].date),x,H-5)});
 }
 
 function drawProgChart(exName,btn){
@@ -859,118 +877,157 @@ function drawProgChart(exName,btn){
  const canvas=document.getElementById('progChart');
  const ctx=canvas.getContext('2d');
  const rect=canvas.parentElement.getBoundingClientRect();
- canvas.width=rect.width*2;canvas.height=360;
- ctx.scale(2,2);
+ canvas.width=rect.width*2;canvas.height=360;ctx.scale(2,2);
  const W=rect.width,H=180;
- 
- const wo=gd(K.w);
  const data=[];
- wo.sort((a,b)=>a.date.localeCompare(b.date)).forEach(w=>{
-  w.exercises.forEach(e=>{
-   if(e.name===exName){
-    const maxW=Math.max(...e.sets.map(s=>s.w));
-    data.push({date:w.date,w:maxW});
-   }
-  });
- });
- 
+ gd(K.w).sort((a,b)=>a.date.localeCompare(b.date)).forEach(w=>{w.exercises.forEach(e=>{if(e.name===exName)data.push({date:w.date,w:Math.max(...e.sets.map(s=>s.w))})})});
  ctx.clearRect(0,0,W,H);
- if(data.length<2){
-  ctx.fillStyle='#64748b';ctx.font='13px -apple-system';ctx.textAlign='center';
-  ctx.fillText('Meer data nodig voor grafiek',W/2,H/2);return;
- }
- 
- const vals=data.map(d=>d.w);
- const min=Math.min(...vals)-5,max=Math.max(...vals)+5;
- const pad={t:20,b:30,l:40,r:10};
- const cW=W-pad.l-pad.r,cH=H-pad.t-pad.b;
- 
+ if(data.length<2){ctx.fillStyle='#64748b';ctx.font='13px -apple-system';ctx.textAlign='center';ctx.fillText('Meer data nodig voor grafiek',W/2,H/2);return}
+ const vals=data.map(d=>d.w),min=Math.min(...vals)-5,max=Math.max(...vals)+5;
+ const pad={t:20,b:30,l:40,r:10},cW=W-pad.l-pad.r,cH=H-pad.t-pad.b;
  ctx.strokeStyle='#1e293b';ctx.lineWidth=0.5;
- for(let i=0;i<=4;i++){
-  const y=pad.t+cH*(i/4);
-  ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke();
-  ctx.fillStyle='#64748b';ctx.font='10px -apple-system';ctx.textAlign='right';
-  ctx.fillText(Math.round(max-(max-min)*(i/4))+'kg',pad.l-5,y+3);
- }
- 
- // Gradient fill
- const grad=ctx.createLinearGradient(0,pad.t,0,H-pad.b);
- grad.addColorStop(0,'rgba(34,197,94,0.15)');grad.addColorStop(1,'rgba(34,197,94,0)');
- ctx.beginPath();
- data.forEach((d,i)=>{
-  const x=pad.l+(i/(data.length-1))*cW;
-  const y=pad.t+(1-(d.w-min)/(max-min))*cH;
-  i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
- });
- ctx.lineTo(pad.l+cW,H-pad.b);ctx.lineTo(pad.l,H-pad.b);ctx.closePath();
- ctx.fillStyle=grad;ctx.fill();
- 
- // Line
- ctx.beginPath();ctx.strokeStyle='#22c55e';ctx.lineWidth=2;
- data.forEach((d,i)=>{
-  const x=pad.l+(i/(data.length-1))*cW;
-  const y=pad.t+(1-(d.w-min)/(max-min))*cH;
-  i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
- });
- ctx.stroke();
- 
- data.forEach((d,i)=>{
-  const x=pad.l+(i/(data.length-1))*cW;
-  const y=pad.t+(1-(d.w-min)/(max-min))*cH;
-  ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fillStyle='#22c55e';ctx.fill();
- });
- 
+ for(let i=0;i<=4;i++){const y=pad.t+cH*(i/4);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke();ctx.fillStyle='#64748b';ctx.font='10px -apple-system';ctx.textAlign='right';ctx.fillText(Math.round(max-(max-min)*(i/4))+'kg',pad.l-5,y+3)}
+ const grad=ctx.createLinearGradient(0,pad.t,0,H-pad.b);grad.addColorStop(0,'rgba(34,197,94,0.15)');grad.addColorStop(1,'rgba(34,197,94,0)');
+ ctx.beginPath();data.forEach((d,i)=>{const x=pad.l+(i/(data.length-1))*cW,y=pad.t+(1-(d.w-min)/(max-min))*cH;i===0?ctx.moveTo(x,y):ctx.lineTo(x,y)});
+ ctx.lineTo(pad.l+cW,H-pad.b);ctx.lineTo(pad.l,H-pad.b);ctx.closePath();ctx.fillStyle=grad;ctx.fill();
+ ctx.beginPath();ctx.strokeStyle='#22c55e';ctx.lineWidth=2;data.forEach((d,i)=>{const x=pad.l+(i/(data.length-1))*cW,y=pad.t+(1-(d.w-min)/(max-min))*cH;i===0?ctx.moveTo(x,y):ctx.lineTo(x,y)});ctx.stroke();
+ data.forEach((d,i)=>{const x=pad.l+(i/(data.length-1))*cW,y=pad.t+(1-(d.w-min)/(max-min))*cH;ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fillStyle='#22c55e';ctx.fill()});
  ctx.fillStyle='#64748b';ctx.font='9px -apple-system';ctx.textAlign='center';
- [0,Math.floor(data.length/2),data.length-1].forEach(i=>{
-  if(!data[i])return;
-  const x=pad.l+(i/(data.length-1))*cW;
-  ctx.fillText(fd(data[i].date),x,H-5);
- });
+ [0,Math.floor(data.length/2),data.length-1].forEach(i=>{if(!data[i])return;const x=pad.l+(i/(data.length-1))*cW;ctx.fillText(fd(data[i].date),x,H-5)});
 }
 
 function calc1RM(){
  const w=parseFloat(document.getElementById('rm1W').value);
  const r=parseInt(document.getElementById('rm1R').value);
  if(!w||!r)return alert('Vul gewicht en reps in!');
- 
  const epley=r===1?w:Math.round(w*(1+r/30)*10)/10;
  const brzycki=r===1?w:Math.round(w*(36/(37-r))*10)/10;
  const lombardi=r===1?w:Math.round(w*Math.pow(r,0.1)*10)/10;
  const avg=Math.round((epley+brzycki+lombardi)/3*10)/10;
- 
  const pcts=[{p:100,l:'1RM'},{p:95,l:'2 reps'},{p:90,l:'4 reps'},{p:85,l:'6 reps'},{p:80,l:'8 reps'},{p:75,l:'10 reps'},{p:70,l:'12 reps'},{p:65,l:'15 reps'}];
- 
- document.getElementById('rm1Result').innerHTML=`
-  <div class="cd" style="border-color:var(--acc)">
-   <div style="text-align:center;margin-bottom:10px">
-    <div style="font-size:12px;color:var(--t2)">Geschatte 1RM</div>
-    <div style="font-size:32px;font-weight:800;color:var(--grn)">${avg} kg</div>
-    <div style="font-size:10px;color:var(--t3)">Epley: ${epley} | Brzycki: ${brzycki} | Lombardi: ${lombardi}</div>
-   </div>
-   <div style="font-size:12px;font-weight:700;margin-bottom:6px;color:var(--t2)">Percentages</div>
-   ${pcts.map(p=>{
-    const kg=Math.round(avg*p.p/100*10)/10;
-    return`<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--brd);font-size:12px"><span>${p.p}% - ${p.l}</span><span style="font-weight:700;color:var(--ac2)">${kg} kg</span></div>`;
-   }).join('')}
-  </div>`;
+ document.getElementById('rm1Result').innerHTML=`<div class="cd" style="border-color:var(--acc)"><div style="text-align:center;margin-bottom:10px"><div style="font-size:12px;color:var(--t2)">Geschatte 1RM</div><div style="font-size:32px;font-weight:800;color:var(--grn)">${avg} kg</div><div style="font-size:10px;color:var(--t3)">Epley: ${epley} | Brzycki: ${brzycki} | Lombardi: ${lombardi}</div></div><div style="font-size:12px;font-weight:700;margin-bottom:6px;color:var(--t2)">Percentages</div>${pcts.map(p=>{const kg=Math.round(avg*p.p/100*10)/10;return`<div style="display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--brd);font-size:12px"><span>${p.p}% - ${p.l}</span><span style="font-weight:700;color:var(--ac2)">${kg} kg</span></div>`}).join('')}</div>`;
 }
 
-// ====================== DOELEN & ACHIEVEMENTS ======================
+// ====================== SPIER BALANS ======================
+function renderMuscleBalance(){
+ const wo=gd(K.w);
+ if(!wo.length){
+  document.getElementById('muscleBalance').innerHTML='<div class="es"><div class="es-i">⚖️</div><p>Log eerst workouts om je balans te zien</p></div>';
+  return;
+ }
+
+ // Tel sets per spiergroep (laatste 4 weken)
+ const cutoff=new Date();cutoff.setDate(cutoff.getDate()-28);
+ const cutStr=cutoff.toISOString().split('T')[0];
+ const recentWO=wo.filter(w=>w.date>=cutStr);
+
+ const counts={};
+ const allM=['Borst','Rug','Schouders','Biceps','Triceps','Quads','Hamstrings','Glutes','Core','Kuiten'];
+ allM.forEach(m=>counts[m]=0);
+
+ recentWO.forEach(w=>{
+  w.exercises.forEach(e=>{
+   getMuscles(e.name).forEach(m=>{
+    if(counts[m]!==undefined)counts[m]+=e.sets.length;
+   });
+  });
+ });
+
+ // Definieer antagonist-paren
+ const pairs=[
+  {name:'Push / Pull',a:'Borst',b:'Rug',icon:'🔄',ideal:'1:1',tip:'Evenveel trekken als duwen beschermt je schouders.'},
+  {name:'Biceps / Triceps',a:'Biceps',b:'Triceps',icon:'💪',ideal:'1:1',tip:'Gelijke arm balans voorkomt elleboogproblemen.'},
+  {name:'Quads / Hamstrings',a:'Quads',b:'Hamstrings',icon:'🦵',ideal:'3:2',tip:'Quads mogen iets meer, maar hamstrings zijn cruciaal voor kniestabiliteit.'},
+  {name:'Borst / Schouders',a:'Borst',b:'Schouders',icon:'🔝',ideal:'2:1',tip:'Te veel borst zonder schouders geeft impingement risico.'},
+ ];
+
+ // Bereken overall balans score (0-100)
+ let totalScore=0,pairCount=0;
+ pairs.forEach(p=>{
+  const a=counts[p.a]||0,b=counts[p.b]||0;
+  if(a+b===0)return;
+  const ratio=Math.min(a,b)/Math.max(a,b);
+  totalScore+=ratio*100;pairCount++;
+ });
+ const score=pairCount?Math.round(totalScore/pairCount):0;
+ const scoreColor=score>=75?'var(--grn)':score>=50?'var(--org)':'var(--red)';
+ const scoreLabel=score>=75?'Goede balans! 💪':score>=50?'Redelijke balans ⚠️':'Onbalans gevonden 🚨';
+
+ let html=`<div class="bal-score">
+  <div>
+   <div style="font-size:11px;color:var(--t2);margin-bottom:2px">Balans Score (4 weken)</div>
+   <div class="bal-score-n" style="color:${scoreColor}">${score}<span style="font-size:16px;color:var(--t3)">/100</span></div>
+  </div>
+  <div class="bal-score-r">
+   <div style="font-size:13px;font-weight:700">${scoreLabel}</div>
+   <div style="font-size:10px;color:var(--t3);margin-top:2px">${recentWO.length} workouts geanalyseerd</div>
+  </div>
+ </div>`;
+
+ pairs.forEach(p=>{
+  const a=counts[p.a]||0,b=counts[p.b]||0;
+  const total=a+b;
+  if(total===0){
+   html+=`<div class="bal-pair"><div class="bal-title">${p.icon} ${p.name}</div><div style="font-size:11px;color:var(--t3)">Geen data — log oefeningen voor deze spiergroepen.</div></div>`;
+   return;
+  }
+  const maxVal=Math.max(a,b,1);
+  const ratio=Math.min(a,b)/Math.max(a,b);
+  let verdictClass,verdictText;
+  if(ratio>=0.75){verdictClass='bal-ok';verdictText='✅ Goed in balans! Ideaal is '+p.ideal+'. '+p.tip}
+  else if(ratio>=0.5){
+   const dominant=a>b?p.a:p.b,weak=a>b?p.b:p.a;
+   verdictClass='bal-warn';verdictText=`⚠️ Lichte onbalans. Je traint ${dominant} vaker dan ${weak}. Voeg meer ${weak} oefeningen toe. ${p.tip}`;
+  }else{
+   const dominant=a>b?p.a:p.b,weak=a>b?p.b:p.a;
+   verdictClass='bal-bad';verdictText=`🚨 Grote onbalans! ${dominant} (${Math.max(a,b)} sets) vs ${weak} (${Math.min(a,b)} sets). Verhoog ${weak} training direct. ${p.tip}`;
+  }
+  const aColor=a>=b?'var(--acc)':'var(--t3)';
+  const bColor=b>=a?'var(--grn)':'var(--t3)';
+  html+=`<div class="bal-pair">
+   <div class="bal-title">${p.icon} ${p.name} <span style="font-weight:400;text-transform:none;color:var(--t3)">— ideaal ${p.ideal}</span></div>
+   <div class="bal-row">
+    <div class="bal-label" style="color:${aColor}">${p.a}</div>
+    <div class="bal-bar-wrap"><div class="bal-bar" style="width:${Math.round((a/maxVal)*100)}%;background:${aColor}"></div></div>
+    <div class="bal-count" style="color:${aColor}">${a}</div>
+   </div>
+   <div class="bal-row">
+    <div class="bal-label" style="color:${bColor}">${p.b}</div>
+    <div class="bal-bar-wrap"><div class="bal-bar" style="width:${Math.round((b/maxVal)*100)}%;background:${bColor}"></div></div>
+    <div class="bal-count" style="color:${bColor}">${b}</div>
+   </div>
+   <div class="bal-verdict ${verdictClass}">${verdictText}</div>
+  </div>`;
+ });
+
+ // Verwaarloosde spiergroepen
+ const neglected=allM.filter(m=>counts[m]===0);
+ if(neglected.length){
+  html+=`<div class="bal-pair" style="border-color:rgba(239,68,68,.3)">
+   <div class="bal-title">😴 Niet getraind (4 weken)</div>
+   <div style="display:flex;flex-wrap:wrap;gap:6px">
+    ${neglected.map(m=>`<span style="background:rgba(239,68,68,.1);color:var(--red);padding:4px 10px;border-radius:6px;font-size:11px;font-weight:600">${m}</span>`).join('')}
+   </div>
+   <div class="bal-verdict bal-bad" style="margin-top:8px">🚨 Deze spiergroepen heb je de afgelopen 4 weken niet getraind. Voeg ze toe aan je schema!</div>
+  </div>`;
+ }
+
+ document.getElementById('muscleBalance').innerHTML=html;
+}
+
+// ====================== DOELEN ======================
 function rGoals(){
  const goals=gd(K.go);
  const gDiv=document.getElementById('goalList');
  if(!goals.length)gDiv.innerHTML='<div class="es"><div class="es-i">🎯</div><p>Nog geen doelen. Voeg er een toe!</p></div>';
  else gDiv.innerHTML=goals.map(g=>{
-  const pct=Math.min(Math.round((g.cur/g.tar)*100),100);
-  const done=pct>=100;
+  const pct=Math.min(Math.round((g.cur/g.tar)*100),100),done=pct>=100;
   return`<div class="goal-c" style="${done?'border-color:var(--grn)':''}"><div class="goal-h"><div class="goal-n">${done?'✅':'🎯'} ${g.name}</div><div style="display:flex;gap:6px;align-items:center"><div class="goal-p">${pct}%</div><button class="del" onclick="delGoal(${g.id})">🗑️</button></div></div>
    <div class="mb-t" style="height:8px;margin-bottom:6px"><div class="mb-f" style="width:${pct}%;background:${done?'var(--grn)':'var(--acc)'}"></div></div>
    <div style="display:flex;justify-content:space-between;font-size:11px;color:var(--t3)"><span>${g.cur} / ${g.tar} ${g.unit}</span>${g.date?`<span>Deadline: ${fd(g.date)}</span>`:''}</div>
    ${!done?`<div class="fr" style="margin-top:8px"><button class="btn bo bsm" onclick="updGoal(${g.id},-1)">➖</button><button class="btn bo bsm" onclick="updGoalCustom(${g.id})">✏️ Aanpassen</button><button class="btn bo bsm" onclick="updGoal(${g.id},1)">➕</button></div>`:''}
   </div>`;
  }).join('');
- 
- // Achievements
  renderAch();
 }
 
@@ -978,22 +1035,21 @@ function saveGoal(){
  const name=document.getElementById('goalName').value.trim();
  if(!name)return alert('Vul een doel in!');
  const goal={id:Date.now(),name,cur:parseFloat(document.getElementById('goalCur').value)||0,tar:parseFloat(document.getElementById('goalTar').value)||0,unit:document.getElementById('goalUnit').value.trim()||'kg',date:document.getElementById('goalDate').value||null};
- const all=gd(K.go);all.push(goal);sd(K.go,all);
- document.getElementById('goalName').value='';document.getElementById('goalCur').value='';document.getElementById('goalTar').value='';document.getElementById('goalUnit').value='';document.getElementById('goalDate').value='';
- closeMo('goalMo');rGoals();
+ const all=gd(K.go);all.push(goal);
+ if(sd(K.go,all)){
+  ['goalName','goalCur','goalTar','goalUnit','goalDate'].forEach(id=>document.getElementById(id).value='');
+  closeMo('goalMo');showToast('🎯 Doel opgeslagen!');rGoals();
+ }
 }
 
 function updGoal(id,dir){
- const all=gd(K.go);
- const g=all.find(x=>x.id===id);if(!g)return;
- g.cur=Math.max(0,g.cur+(dir*2.5));
- sd(K.go,all);rGoals();
+ const all=gd(K.go),g=all.find(x=>x.id===id);if(!g)return;
+ g.cur=Math.max(0,g.cur+(dir*2.5));sd(K.go,all);rGoals();
 }
 
 function updGoalCustom(id){
- const val=prompt('Nieuwe huidige waarde:');
- if(val===null)return;
- const all=gd(K.go);const g=all.find(x=>x.id===id);if(!g)return;
+ const val=prompt('Nieuwe huidige waarde:');if(val===null)return;
+ const all=gd(K.go),g=all.find(x=>x.id===id);if(!g)return;
  g.cur=parseFloat(val)||g.cur;sd(K.go,all);rGoals();
 }
 
@@ -1014,25 +1070,17 @@ const ACHIEVEMENTS=[
  {id:'streak_30',icon:'🌟',name:'30 Dagen Streak',desc:'Een maand beast mode!',check:()=>{const d=[...new Set(gd(K.w).map(w=>w.date))].sort().reverse();let s=0,c=new Date();if(!d.includes(td()))c.setDate(c.getDate()-1);for(let i=0;i<365;i++){if(d.includes(c.toISOString().split('T')[0])){s++;c.setDate(c.getDate()-1)}else break}return s>=30}},
  {id:'pr_5',icon:'🥇',name:'5 PR\'s',desc:'5 personal records',check:()=>Object.keys(calcPRs()).length>=5},
  {id:'bw_log',icon:'⚖️',name:'Gewicht Logger',desc:'Log je gewicht 10 keer',check:()=>gd(K.b).length>=10},
- {id:'meal_pro',icon:'🥩',name:'Eiwit Koning',desc:'Haal je eiwit doel 1 dag',check:()=>{const g=gg();const ml=gd(K.m).filter(m=>m.date===td());return ml.reduce((s,m)=>s+(m.pro||0),0)>=g.pro}},
+ {id:'meal_pro',icon:'🥩',name:'Eiwit Koning',desc:'Haal je eiwit doel 1 dag',check:()=>{const g=gg();return gd(K.m).filter(m=>m.date===td()).reduce((s,m)=>s+(m.pro||0),0)>=g.pro}},
  {id:'template',icon:'📋',name:'Template Maker',desc:'Maak je eerste template',check:()=>gd(K.t).length>=1},
  {id:'goal_done',icon:'🎯',name:'Goal Crusher',desc:'Behaal een doel',check:()=>gd(K.go).some(g=>g.cur>=g.tar)},
  {id:'heavy',icon:'🦍',name:'Heavy Lifter',desc:'Til 100kg+ in een set',check:()=>gd(K.w).some(w=>w.exercises.some(e=>e.sets.some(s=>s.w>=100)))},
 ];
 
 function checkAch(){
- const unlocked=JSON.parse(localStorage.getItem('ft_ach')||'[]');
- let newlyUnlocked=[];
- ACHIEVEMENTS.forEach(a=>{
-  if(!unlocked.includes(a.id)&&a.check()){
-   unlocked.push(a.id);
-   newlyUnlocked.push(a);
-  }
- });
+ const unlocked=JSON.parse(localStorage.getItem('ft_ach')||'[]');let newlyUnlocked=[];
+ ACHIEVEMENTS.forEach(a=>{if(!unlocked.includes(a.id)&&a.check()){unlocked.push(a.id);newlyUnlocked.push(a)}});
  localStorage.setItem('ft_ach',JSON.stringify(unlocked));
- if(newlyUnlocked.length){
-  setTimeout(()=>alert('🏆 Achievement Unlocked!\n\n'+newlyUnlocked.map(a=>a.icon+' '+a.name).join('\n')),500);
- }
+ if(newlyUnlocked.length)setTimeout(()=>alert('🏆 Achievement Unlocked!\n\n'+newlyUnlocked.map(a=>a.icon+' '+a.name).join('\n')),500);
 }
 
 function renderAch(){
@@ -1042,49 +1090,32 @@ function renderAch(){
   return`<div class="ach-c ${done?'unlocked':'locked'}"><div class="ach-i">${a.icon}</div><div class="ach-n">${a.name}</div><div class="ach-d">${a.desc}</div>${done?'<div style="color:var(--yel);font-size:10px;margin-top:4px">✅ Behaald!</div>':''}</div>`;
  }).join('');
 }
+
 // ====================== BACKUP ======================
 function exportData(){
  const data={};
- Object.keys(localStorage).forEach(k=>{
-  if(k.startsWith('ft_'))data[k]=localStorage.getItem(k);
- });
+ Object.keys(localStorage).forEach(k=>{if(k.startsWith('ft_'))data[k]=localStorage.getItem(k)});
  data['ft_ach']=localStorage.getItem('ft_ach')||'[]';
- const json=JSON.stringify(data,null,2);
- const blob=new Blob([json],{type:'application/json'});
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
  const url=URL.createObjectURL(blob);
- const a=document.createElement('a');
- a.href=url;
- a.download='fittrack-backup-'+td()+'.json';
- document.body.appendChild(a);
- a.click();
- document.body.removeChild(a);
- URL.revokeObjectURL(url);
+ const a=document.createElement('a');a.href=url;a.download='fittrack-backup-'+td()+'.json';
+ document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(url);
  localStorage.setItem('ft_lastbackup',new Date().toLocaleString('nl'));
- alert('✅ Backup opgeslagen!');
- updBackupInfo();
+ showToast('📤 Backup geëxporteerd!');updBackupInfo();
 }
 
 function importData(e){
- const file=e.target.files[0];
- if(!file)return;
+ const file=e.target.files[0];if(!file)return;
  if(!confirm('⚠️ Dit vervangt al je huidige data. Doorgaan?'))return;
  const reader=new FileReader();
  reader.onload=function(ev){
   try{
-   const data=JSON.parse(ev.target.result);
-   let count=0;
-   Object.keys(data).forEach(k=>{
-    localStorage.setItem(k,data[k]);
-    count++;
-   });
-   alert('✅ '+count+' items geïmporteerd! App wordt herladen...');
-   location.reload();
-  }catch(err){
-   alert('❌ Ongeldig bestand!');
-  }
+   const data=JSON.parse(ev.target.result);let count=0;
+   Object.keys(data).forEach(k=>{localStorage.setItem(k,data[k]);count++});
+   alert('✅ '+count+' items geïmporteerd! App wordt herladen...');location.reload();
+  }catch(err){alert('❌ Ongeldig bestand!')}
  };
- reader.readAsText(file);
- e.target.value='';
+ reader.readAsText(file);e.target.value='';
 }
 
 function updBackupInfo(){
@@ -1092,16 +1123,224 @@ function updBackupInfo(){
  const div=document.getElementById('lastBackup');
  if(div)div.textContent=last?'Laatste backup: '+last:'Nog geen backup gemaakt';
 }
+
+// ====================== WORKOUT SAMENVATTING ======================
+function showWorkoutSummary(wo, prevWOs){
+ // Stats
+ const totSets=wo.exercises.reduce((s,e)=>s+e.sets.length,0);
+ const totVol=Math.round(wo.exercises.reduce((s,e)=>s+e.sets.reduce((s2,st)=>s2+st.w*st.r,0),0));
+ const topEx=wo.exercises.reduce((best,e)=>{const v=e.sets.reduce((s,st)=>s+st.w*st.r,0);return v>(best.v||0)?{name:e.name,v}:best},{});
+
+ document.getElementById('sumStats').innerHTML=`
+  <div class="sum-stat"><div class="sv" style="color:var(--acc)">${wo.exercises.length}</div><div class="sl">Oefeningen</div></div>
+  <div class="sum-stat"><div class="sv" style="color:var(--grn)">${totSets}</div><div class="sl">Sets</div></div>
+  <div class="sum-stat"><div class="sv" style="color:var(--org)">${totVol}</div><div class="sl">kg Volume</div></div>`;
+
+ document.getElementById('sumExList').innerHTML=wo.exercises.map(e=>{
+  const maxW=Math.max(...e.sets.map(s=>s.w));
+  const vol=Math.round(e.sets.reduce((s,st)=>s+st.w*st.r,0));
+  return`<div class="sum-ex"><h4>${e.name}</h4><div class="sum-set">${e.sets.map((s,i)=>`Set ${i+1}: ${s.w}kg × ${s.r}`).join(' • ')} <span style="color:var(--t3)">— ${vol}kg vol</span></div></div>`;
+ }).join('');
+
+ // PR check
+ let prs=[];
+ wo.exercises.forEach(e=>{
+  const n=e.name.toLowerCase().trim();let pm=0;
+  prevWOs.forEach(pw=>{pw.exercises.forEach(pe=>{if(pe.name.toLowerCase().trim()===n)pe.sets.forEach(s=>{if(s.w>pm)pm=s.w})})});
+  const cm=Math.max(...e.sets.map(s=>s.w));
+  if(cm>pm&&pm>0)prs.push(`🏆 ${e.name}: ${cm}kg`);
+ });
+ document.getElementById('sumPR').innerHTML=prs.length?`<div class="bal-verdict bal-ok" style="font-weight:700">${prs.join('<br>')}</div>`:'';
+
+ openMo('sumMo');
+}
+
+// ====================== HERSTEL SCORE ======================
+function renderHerstelScore(){
+ const wo=gd(K.w);
+ const div=document.getElementById('herstelScore');
+ if(wo.length<3){div.innerHTML='<div class="es"><div class="es-i">😴</div><p>Log minimaal 3 workouts voor herstel score</p></div>';return}
+
+ // Laatste 14 dagen
+ const days14=[];
+ for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);days14.push(d.toISOString().split('T')[0])}
+ const trainDays=new Set(wo.map(w=>w.date));
+ let trainCount=0,restCount=0;
+ days14.forEach(d=>{trainDays.has(d)?trainCount++:restCount++});
+
+ // Ratio: ideaal is ~3:4 (3 train, 4 rust per week)
+ const ratio=restCount/(trainCount||1);
+ let score,color,label,advice;
+ if(ratio<0.5){score=20;color='var(--red)';label='Overbelasting risico 🚨';advice='Je traint te veel zonder voldoende rust. Spieren groeien tijdens rust, niet tijdens training!'}
+ else if(ratio<1){score=55;color='var(--org)';label='Matige herstel ⚠️';advice='Voeg meer rustdagen toe. Mik op minimaal 1 rustdag per 2 trainingsdagen.'}
+ else if(ratio<2){score=85;color='var(--grn)';label='Goede herstel ✅';advice='Perfecte balans! Je geeft je lichaam genoeg tijd om te herstellen en sterker te worden.'}
+ else{score=60;color='var(--cyn)';label='Misschien te weinig training 💤';advice='Je rust vaker dan je traint. Verhoog je trainingsfrequentie voor meer resultaat.'}
+
+ // Visualiseer de 14 dagen als dots
+ const dots=days14.map(d=>{
+  const isT=trainDays.has(d);
+  return`<div style="width:18px;height:18px;border-radius:50%;background:${isT?'var(--acc)':'var(--bg3)'};border:1px solid ${isT?'var(--acc)':'var(--brd)'};display:inline-flex;align-items:center;justify-content:center;font-size:9px">${isT?'💪':''}</div>`;
+ }).join('');
+
+ const circumference=2*Math.PI*28;
+ const dash=circumference*(score/100);
+
+ div.innerHTML=`<div class="analyse-card">
+  <div class="herstel-ring">
+   <div class="ring-wrap">
+    <svg width="72" height="72" viewBox="0 0 72 72">
+     <circle cx="36" cy="36" r="28" fill="none" stroke="var(--bg3)" stroke-width="7"/>
+     <circle cx="36" cy="36" r="28" fill="none" stroke="${color}" stroke-width="7" stroke-dasharray="${dash} ${circumference}" stroke-linecap="round"/>
+    </svg>
+    <div class="ring-txt"><div class="rv" style="color:${color}">${score}</div><div class="rl">score</div></div>
+   </div>
+   <div>
+    <div style="font-size:14px;font-weight:800;margin-bottom:4px">${label}</div>
+    <div style="font-size:11px;color:var(--t2);line-height:1.5">${advice}</div>
+   </div>
+  </div>
+  <div style="font-size:11px;color:var(--t3);margin-bottom:6px">Laatste 14 dagen (💪=training)</div>
+  <div style="display:flex;gap:4px;flex-wrap:wrap">${dots}</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px">
+   <div style="text-align:center;padding:8px;background:var(--bg);border-radius:8px"><div style="font-size:18px;font-weight:800;color:var(--acc)">${trainCount}</div><div style="font-size:10px;color:var(--t3)">Trainingsdagen</div></div>
+   <div style="text-align:center;padding:8px;background:var(--bg);border-radius:8px"><div style="font-size:18px;font-weight:800;color:var(--grn)">${restCount}</div><div style="font-size:10px;color:var(--t3)">Rustdagen</div></div>
+  </div>
+ </div>`;
+}
+
+// ====================== FREQUENTIE ANALYSE ======================
+function renderFreqAnalyse(){
+ const wo=gd(K.w);
+ const div=document.getElementById('freqAnalyse');
+ if(!wo.length){div.innerHTML='<div class="es"><p>Nog geen workouts</p></div>';return}
+
+ // Ideale freq per spier per week (wetenschappelijk onderbouwd)
+ const ideal={
+  'Borst':{min:1.5,max:3,label:'2–3×/week'},
+  'Rug':{min:1.5,max:3,label:'2–3×/week'},
+  'Schouders':{min:1,max:3,label:'2–3×/week'},
+  'Biceps':{min:1.5,max:3,label:'2–3×/week'},
+  'Triceps':{min:1.5,max:3,label:'2–3×/week'},
+  'Quads':{min:1,max:2.5,label:'1–2×/week'},
+  'Hamstrings':{min:1,max:2.5,label:'1–2×/week'},
+  'Glutes':{min:1,max:2.5,label:'1–2×/week'},
+  'Core':{min:2,max:4,label:'2–4×/week'},
+  'Kuiten':{min:2,max:4,label:'2–4×/week'},
+ };
+
+ // Tel trainingen per spier in laatste 4 weken → per week gemiddeld
+ const cutoff=new Date();cutoff.setDate(cutoff.getDate()-28);
+ const cutStr=cutoff.toISOString().split('T')[0];
+ const recentWO=wo.filter(w=>w.date>=cutStr);
+ const counts={};
+ Object.keys(ideal).forEach(m=>counts[m]=0);
+ recentWO.forEach(w=>{
+  const dayMuscles=new Set();
+  w.exercises.forEach(e=>{getMuscles(e.name).forEach(m=>{if(counts[m]!==undefined)dayMuscles.add(m)})});
+  dayMuscles.forEach(m=>counts[m]++);
+ });
+
+ // Per week gemiddeld
+ const perWeek={};
+ Object.keys(counts).forEach(m=>perWeek[m]=Math.round(counts[m]/4*10)/10);
+
+ let html='<div class="analyse-card">';
+ Object.keys(ideal).forEach(m=>{
+  const freq=perWeek[m]||0;
+  const id=ideal[m];
+  const maxBar=id.max+1;
+  const pct=Math.min((freq/maxBar)*100,100);
+  let color,tag,tagClass;
+  if(freq===0){color='var(--t3)';tag='Niet getraind';tagClass='stag-low'}
+  else if(freq<id.min){color='var(--org)';tag='Te weinig';tagClass='stag-warn'}
+  else if(freq<=id.max){color='var(--grn)';tag='Ideaal ✅';tagClass='stag-ok'}
+  else{color='var(--red)';tag='Te veel';tagClass='stag-alarm'}
+
+  html+=`<div class="freq-item">
+   <div class="freq-name" style="color:${color}">${m}</div>
+   <div class="freq-bar-wrap"><div class="freq-bar" style="width:${pct}%;background:${color}"></div></div>
+   <div style="font-size:10px;color:var(--t3);width:28px;text-align:center">${freq}×</div>
+   <div class="freq-tag ${tagClass}">${tag}</div>
+  </div>`;
+ });
+ html+=`<div style="font-size:10px;color:var(--t3);margin-top:8px">Gem. per week (laatste 4 weken). Ideale bereiken: ${Object.entries(ideal).map(([m,v])=>`${m} ${v.label}`).join(', ')}.</div>`;
+ html+='</div>';
+ div.innerHTML=html;
+}
+
+// ====================== STAGNATIE ALARM ======================
+function renderStagnatieAlarm(){
+ const wo=gd(K.w);
+ const div=document.getElementById('stagnatieAlarm');
+ if(wo.length<5){div.innerHTML='<div class="es"><div class="es-i">🔁</div><p>Log meer workouts voor stagnatie detectie</p></div>';return}
+
+ // Per oefening: kijk of er de laatste 3 weken progressie is
+ const cutoff3=new Date();cutoff3.setDate(cutoff3.getDate()-21);
+ const cutStr3=cutoff3.toISOString().split('T')[0];
+ const cutoff6=new Date();cutoff6.setDate(cutoff6.getDate()-42);
+ const cutStr6=cutoff6.toISOString().split('T')[0];
+
+ // Verzamel per oefening max gewicht per sessie
+ const exMap={};
+ wo.sort((a,b)=>a.date.localeCompare(b.date)).forEach(w=>{
+  w.exercises.forEach(e=>{
+   const n=e.name.toLowerCase().trim();
+   if(!exMap[n])exMap[n]={name:e.name,sessions:[]};
+   exMap[n].sessions.push({date:w.date,maxW:Math.max(...e.sets.map(s=>s.w))});
+  });
+ });
+
+ const stagnated=[],progressing=[],insufficient=[];
+
+ Object.values(exMap).forEach(ex=>{
+  const recent=ex.sessions.filter(s=>s.date>=cutStr3);
+  const older=ex.sessions.filter(s=>s.date>=cutStr6&&s.date<cutStr3);
+  if(recent.length<2){insufficient.push(ex.name);return}
+  const recentMax=Math.max(...recent.map(s=>s.maxW));
+  const olderMax=older.length?Math.max(...older.map(s=>s.maxW)):null;
+  // Check of er progressie is binnen recente sessies
+  const firstRecent=recent[0].maxW,lastRecent=recent[recent.length-1].maxW;
+  if(lastRecent>firstRecent||(olderMax&&recentMax>olderMax)){
+   progressing.push({name:ex.name,gain:lastRecent-firstRecent});
+  }else{
+   stagnated.push({name:ex.name,weight:recentMax,sessions:recent.length});
+  }
+ });
+
+ let html='';
+ if(stagnated.length){
+  html+=`<div class="analyse-card" style="border-color:rgba(249,115,22,.3)">
+   <div class="analyse-title">⚠️ Stagnatie gedetecteerd (${stagnated.length} oefeningen)</div>
+   <div style="font-size:11px;color:var(--t2);margin-bottom:10px">Geen gewichtsprogressie in de laatste 3 weken:</div>
+   ${stagnated.map(e=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--brd)">
+    <div><div style="font-size:12px;font-weight:600">${e.name}</div><div style="font-size:10px;color:var(--t3)">${e.sessions} sessies op ${e.weight}kg</div></div>
+    <div class="freq-tag stag-warn">Stagneert</div>
+   </div>`).join('')}
+   <div class="bal-verdict bal-warn" style="margin-top:8px">💡 Tips: verhoog gewicht (+2.5kg), doe meer reps, extra sets, of varieer de oefening.</div>
+  </div>`;
+ }
+ if(progressing.length){
+  html+=`<div class="analyse-card" style="border-color:rgba(34,197,94,.25)">
+   <div class="analyse-title">🚀 Goede progressie (${progressing.length} oefeningen)</div>
+   ${progressing.map(e=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--brd)">
+    <div style="font-size:12px;font-weight:600">${e.name}</div>
+    <div class="freq-tag stag-ok">${e.gain>0?'+'+e.gain+'kg':'Groeiend'}</div>
+   </div>`).join('')}
+  </div>`;
+ }
+ if(!stagnated.length&&!progressing.length){
+  html='<div class="es"><p>Nog niet genoeg data per oefening. Blijf loggen!</p></div>';
+ }
+ div.innerHTML=html;
+}
+
 // ====================== INIT ======================
 function init(){
- rHome();
- // Check achievements on load
- checkAch();
- updBackupInfo();
- // Update time every minute
- setInterval(()=>{
-  document.getElementById('hTime').textContent=new Date().toLocaleTimeString('nl',{hour:'2-digit',minute:'2-digit'});
- },60000);
+ if(!testStorage()){
+  document.getElementById('storageBanner').style.display='block';
+ }
+ rHome();checkAch();updBackupInfo();
+ setInterval(()=>{document.getElementById('hTime').textContent=new Date().toLocaleTimeString('nl',{hour:'2-digit',minute:'2-digit'})},60000);
 }
 
 init();
