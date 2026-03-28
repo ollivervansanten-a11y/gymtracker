@@ -169,6 +169,16 @@ canvas{width:100%!important;height:100%!important}
   <div class="sc or"><div class="ico">🥩</div><div class="val" id="sP">0g</div><div class="lbl">Eiwit vandaag</div></div>
   <div class="sc pu"><div class="ico">🏆</div><div class="val" id="sPR">0</div><div class="lbl">Personal Records</div></div>
  </div>
+ <div class="st">💾 Data Backup</div>
+<div class="cd">
+ <p style="font-size:12px;color:var(--t2);margin-bottom:10px">Exporteer je data als backup zodat je niks kwijtraakt. Importeer om te herstellen.</p>
+ <div class="fr">
+  <button class="btn bo" onclick="exportData()">📤 Exporteren</button>
+  <button class="btn bo" onclick="document.getElementById('importFile').click()">📥 Importeren</button>
+ </div>
+ <input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(event)">
+ <div id="lastBackup" style="font-size:10px;color:var(--t3);margin-top:8px"></div>
+</div>
  <div class="st">📊 Recente Activiteit</div>
  <div id="recentAct"></div>
 </div>
@@ -1032,12 +1042,62 @@ function renderAch(){
   return`<div class="ach-c ${done?'unlocked':'locked'}"><div class="ach-i">${a.icon}</div><div class="ach-n">${a.name}</div><div class="ach-d">${a.desc}</div>${done?'<div style="color:var(--yel);font-size:10px;margin-top:4px">✅ Behaald!</div>':''}</div>`;
  }).join('');
 }
+// ====================== BACKUP ======================
+function exportData(){
+ const data={};
+ Object.keys(localStorage).forEach(k=>{
+  if(k.startsWith('ft_'))data[k]=localStorage.getItem(k);
+ });
+ data['ft_ach']=localStorage.getItem('ft_ach')||'[]';
+ const json=JSON.stringify(data,null,2);
+ const blob=new Blob([json],{type:'application/json'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;
+ a.download='fittrack-backup-'+td()+'.json';
+ document.body.appendChild(a);
+ a.click();
+ document.body.removeChild(a);
+ URL.revokeObjectURL(url);
+ localStorage.setItem('ft_lastbackup',new Date().toLocaleString('nl'));
+ alert('✅ Backup opgeslagen!');
+ updBackupInfo();
+}
 
+function importData(e){
+ const file=e.target.files[0];
+ if(!file)return;
+ if(!confirm('⚠️ Dit vervangt al je huidige data. Doorgaan?'))return;
+ const reader=new FileReader();
+ reader.onload=function(ev){
+  try{
+   const data=JSON.parse(ev.target.result);
+   let count=0;
+   Object.keys(data).forEach(k=>{
+    localStorage.setItem(k,data[k]);
+    count++;
+   });
+   alert('✅ '+count+' items geïmporteerd! App wordt herladen...');
+   location.reload();
+  }catch(err){
+   alert('❌ Ongeldig bestand!');
+  }
+ };
+ reader.readAsText(file);
+ e.target.value='';
+}
+
+function updBackupInfo(){
+ const last=localStorage.getItem('ft_lastbackup');
+ const div=document.getElementById('lastBackup');
+ if(div)div.textContent=last?'Laatste backup: '+last:'Nog geen backup gemaakt';
+}
 // ====================== INIT ======================
 function init(){
  rHome();
  // Check achievements on load
  checkAch();
+ updBackupInfo();
  // Update time every minute
  setInterval(()=>{
   document.getElementById('hTime').textContent=new Date().toLocaleTimeString('nl',{hour:'2-digit',minute:'2-digit'});
