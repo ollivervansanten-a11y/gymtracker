@@ -786,7 +786,7 @@ function delMeal(id){
 
 function saveGoals(){
  const g={cal:parseInt(document.getElementById('gCal').value)||2500,pro:parseInt(document.getElementById('gPro').value)||150,car:parseInt(document.getElementById('gCar').value)||300,fat:parseInt(document.getElementById('gFat').value)||80};
- if(sd(K.g,JSON.stringify(g)))showToast('⚙️ Doelen opgeslagen!');
+ if(sd(K.g,g))showToast('⚙️ Doelen opgeslagen!');
  rFood();
 }
 
